@@ -1,6 +1,13 @@
 # Hardware
 The hardware folder has several useful classes with the necessary functions.
 
+## Contents:
+- hardware.getPCA
+- hardware.ESC
+- hardware.Servo
+- hardware.CameraHandler
+- hardware.Car
+
 ### `hardware.getPCA`
 `hardware.getPCA(frequency=60) -> PCA9685`
 
@@ -12,7 +19,7 @@ import hardware
 
 pca = hardware.getPCA()
 ```
-
+---
 ### `hardware.ESC`
 `hardware.ESC(channel: PWMChannel) -> ESC`
 
@@ -28,7 +35,7 @@ esc.speed = 1 # Forward
 esc.speed = -1 # Backward
 esc.speed = 0 # Stop
 ```
-
+---
 ### `hardware.Servo`
 `hardware.Servo(channel: PWMChannel) -> Servo`
 
@@ -42,7 +49,7 @@ servo = hardware.Servo(pca.channels[0]) # replace with used channel
 servo.turn(90) # Turn 90 degrees
 servo.turn(180) # Turn 180 degrees
 ```
-
+---
 ### `hardware.CameraHandler`
 `hardware.CameraHandler(camera, calibratePatternSize: Tuple[int] = (5,5), lowThreshold=65, highThreshold=255, capProp=None) -> CameraHandler`
 
@@ -54,7 +61,7 @@ Uses checkerboard pattern recognition from opencv to get ROI (Region of interest
 - `lowThreshold`: Lower threshold value
 - `highThreshold`: Higher threshold value
 - `capProp`: Additional camera setting. (e.g. `cv2.CAP_DSHOW`)
-
+---
 ### `hardware.Car`
 `hardware.Car(pca: PCA9685, escChannel: int, steerChannel: int, camera) -> Car`
 
