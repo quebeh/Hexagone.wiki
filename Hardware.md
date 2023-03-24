@@ -1,7 +1,7 @@
 # Hardware
 The hardware folder has several useful classes with the necessary functions.
 
->- ### `hardware.getPCA`
+### `hardware.getPCA`
 `hardware.getPCA(frequency=60) -> PCA9685`
 
 Returns a `adafruit_pca9685.PCA9685` object with the given frequency 
@@ -13,7 +13,7 @@ import hardware
 pca = hardware.getPCA()
 ```
 
->- ### `hardware.ESC`
+### `hardware.ESC`
 `hardware.ESC(channel: PWMChannel) -> ESC`
 
 Calibrates a connected ESC and provides a speed controller
@@ -29,7 +29,7 @@ esc.speed = -1 # Backward
 esc.speed = 0 # Stop
 ```
 
->- ### `hardware.Servo`
+### `hardware.Servo`
 `hardware.Servo(channel: PWMChannel) -> Servo`
 
 Calculates duty cycle for servo
@@ -43,7 +43,7 @@ servo.turn(90) # Turn 90 degrees
 servo.turn(180) # Turn 180 degrees
 ```
 
->- ### `hardware.CameraHandler`
+### `hardware.CameraHandler`
 `hardware.CameraHandler(camera, calibratePatternSize: Tuple[int] = (5,5), lowThreshold=65, highThreshold=255, capProp=None) -> CameraHandler`
 
 A simplifier for the camera post-processing and prediction.
@@ -55,7 +55,7 @@ Uses checkerboard pattern recognition from opencv to get ROI (Region of interest
 - `highThreshold`: Higher threshold value
 - `capProp`: Additional camera setting. (e.g. `cv2.CAP_DSHOW`)
 
->- ### `hardware.Car`
+### `hardware.Car`
 `hardware.Car(pca: PCA9685, escChannel: int, steerChannel: int, camera) -> Car`
 
 A class to combine and simplify ESC, servo and camera together 
