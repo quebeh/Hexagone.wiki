@@ -1,7 +1,7 @@
 # Hardware
 The hardware folder has several useful classes with the necessary functions.
 
-## Contents:
+## Contents
 - [`hardware.getPCA`](https://github.com/quebeh/Hexagone/wiki/Hardware#hardwaregetpca)
 - [`hardware.ESC`](https://github.com/quebeh/Hexagone/wiki/Hardware#hardwareesc)
 - [`hardware.Servo`](https://github.com/quebeh/Hexagone/wiki/Hardware#hardwareservo)
