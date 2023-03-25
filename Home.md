@@ -3,7 +3,7 @@ Welcome to the Hexagone wiki!
 Hexagone was not meant for a library. The resources on this repo DOES have some usable classes.
 (This was ran on an NVIDIA Jetson Nano Developer Kit B01, with python3.8)
 
-Quick start
+## Quick start
 Make sure you have Python version 3.7+.
 Install cv2 and adafruit_pca9685 (required for PCA9685 control)
 
